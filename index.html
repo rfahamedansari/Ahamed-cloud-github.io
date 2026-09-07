@@ -1,27 +1,56 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Ahamed Ansari - Portfolio</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahamed Ansari | Project & Service Delivery Manager</title>
+<meta name="description" content="Ahamed Ansari — Project & Service Delivery Manager specializing in Enterprise ICT Operations, ITSM, Managed Services and Telecom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a2b;--blue:#1267c4;--cyan:#25a7d9;--ink:#10243b;--muted:#617084;--light:#f5f8fc;--white:#fff;--line:#dfe7f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope;font-weight:800;color:var(--navy);text-decoration:none}.brand b{color:var(--blue)}.links{display:flex;gap:24px;align-items:center}.links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem}.cta{background:var(--blue);color:#fff!important;padding:10px 16px;border-radius:8px}
+.hero{background:linear-gradient(135deg,#071a2b 0%,#0d3762 58%,#1267c4 100%);color:white;padding:95px 0 82px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-170px;top:-210px;background:rgba(37,167,217,.18)}.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 14px;border-radius:99px;font-size:.86rem}.hero h1{font:800 clamp(2.4rem,6vw,4.7rem)/1.1 Manrope;margin:22px 0 14px}.hero h2{font-size:clamp(1.2rem,2.8vw,2rem);color:#a9dcf4;margin:0 0 22px}.hero p{max-width:780px;font-size:1.08rem;color:#d7e6f5}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;text-decoration:none;padding:13px 20px;border-radius:8px;font-weight:700}.primary{background:#fff;color:var(--navy)}.secondary{border:1px solid rgba(255,255,255,.4);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 12px 35px rgba(15,37,63,.08)}.stat strong{display:block;font-size:1.7rem;color:var(--blue)}.stat span{font-size:.85rem;color:var(--muted)}
+section{padding:82px 0}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.09em;font-size:.75rem}.title{font:800 clamp(1.9rem,4vw,2.8rem)/1.2 Manrope;margin:8px 0 18px}.lead{max-width:800px;color:var(--muted)}.grid2{display:grid;grid-template-columns:1.3fr .7fr;gap:42px}.card{background:var(--light);border:1px solid var(--line);border-radius:14px;padding:26px}.card h3{margin-top:0}.meta{list-style:none;padding:0;margin:0}.meta li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px}.meta span:first-child{color:var(--muted)}
+.skills{background:var(--light)}.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{background:#fff;padding:25px;border:1px solid var(--line);border-radius:12px}.skill h3{margin-top:0}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.82rem;padding:6px 9px;background:#eef5fc;color:#28567d;border-radius:6px}
+.timeline{border-left:2px solid var(--line);margin-left:12px;padding-left:28px}.job{position:relative;margin:0 0 28px}.job:before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:var(--blue);left:-35px;top:8px}.job h3{margin:0}.period{color:var(--blue);font-weight:700;font-size:.9rem}.job p,.job li{color:var(--muted)}
+.certgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cert{border:1px solid var(--line);border-radius:10px;padding:18px;text-align:center;font-weight:800;background:#fff}.cert small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+.contact{background:var(--navy);color:#fff}.contact .lead{color:#b8c8d8}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact a{color:#fff}
+footer{padding:25px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:800px){.links{display:none}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.skillgrid{grid-template-columns:1fr}.certgrid{grid-template-columns:repeat(2,1fr)}section{padding:62px 0}.hero{padding:75px 0}}
+</style>
 </head>
 <body>
+<nav><div class="wrap nav"><a class="brand" href="#">AHAMED <b>ANSARI</b></a><div class="links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a class="cta" href="#contact">Contact</a></div></div></nav>
 
+<header class="hero"><div class="wrap">
+<span class="badge">Open to Opportunities • UAE • Saudi Arabia • Qatar</span>
 <h1>Ahamed Ansari</h1>
-<p>Service Delivery Engineer | PMP | CSM | Azure Solution Architect</p>
+<h2>Project &amp; Service Delivery Manager | Enterprise ICT Operations | ITSM Lead</h2>
+<p>PMP-certified Project &amp; Service Delivery professional with 14+ years of experience across enterprise ICT, telecom, managed services and service operations. Experienced in end-to-end delivery, stakeholder and vendor management, SLA/KPI governance, service assurance and operational improvement.</p>
+<div class="buttons"><a class="btn primary" href="#contact">Contact Me</a><a class="btn secondary" href="#experience">View Experience</a></div>
+</div></header>
 
-<h2>About</h2>
-<p>PMP-certified professional with 12+ years of experience delivering IT infrastructure, telecom, and Azure cloud programs with strong SLA and stakeholder management.</p>
+<div class="wrap stats"><div class="stat"><strong>14+</strong><span>Years Experience</span></div><div class="stat"><strong>PMP</strong><span>Project Management</span></div><div class="stat"><strong>ITIL 4</strong><span>Service Management</span></div><div class="stat"><strong>GCC</strong><span>UAE • KSA • Qatar</span></div></div>
 
-<h2>Skills</h2>
-<ul>
-<li>Service Delivery</li>
-<li>Project Management</li>
-<li>Microsoft Azure</li>
-<li>Incident & Change Management</li>
-</ul>
+<section id="about"><div class="wrap grid2"><div><div class="eyebrow">Professional Profile</div><h2 class="title">Delivering Projects. Strengthening Services.</h2><p class="lead">I combine project delivery discipline with hands-on service management experience to help organizations deliver technology services reliably and efficiently.</p><p>My experience spans project and service delivery, enterprise connectivity, managed services, customer operations, ITSM governance, service transition, stakeholder engagement and cross-functional coordination.</p><p>My technology exposure includes MPLS, IPVPN, SD-WAN, GPON, FTTH, Wi-Fi, RF, Fixed LTE, Satellite, UCaaS, leased lines and Microsoft Azure.</p></div><div class="card"><h3>Recruiter Snapshot</h3><ul class="meta"><li><span>Primary Role</span><b>Project &amp; Service Delivery</b></li><li><span>Domain</span><b>Enterprise ICT &amp; Telecom</b></li><li><span>Service Focus</span><b>ITSM &amp; Managed Services</b></li><li><span>Methods</span><b>Agile • Scrum • Waterfall</b></li><li><span>Target Markets</span><b>UAE • KSA • Qatar</b></li></ul></div></div></section>
 
-<h2>Contact</h2>
-<p>Email: rfahamedansari@gmail.com</p>
+<section id="expertise" class="skills"><div class="wrap"><div class="eyebrow">Core Competencies</div><h2 class="title">Areas of Expertise</h2><div class="skillgrid">
+<div class="skill"><h3>Project Delivery</h3><div class="tags"><span class="tag">End-to-End Delivery</span><span class="tag">Project Governance</span><span class="tag">Risk Management</span><span class="tag">Stakeholders</span><span class="tag">Vendors</span></div></div>
+<div class="skill"><h3>Service Delivery &amp; ITSM</h3><div class="tags"><span class="tag">SLA / KPI</span><span class="tag">Incident Management</span><span class="tag">Problem Management</span><span class="tag">Change Management</span><span class="tag">Service Transition</span></div></div>
+<div class="skill"><h3>Enterprise ICT</h3><div class="tags"><span class="tag">Managed Services</span><span class="tag">Enterprise Networks</span><span class="tag">Cloud</span><span class="tag">Telecom</span><span class="tag">Service Assurance</span></div></div>
+</div></div></section>
 
-</body>
-</html>
+<section id="experience"><div class="wrap"><div class="eyebrow">Career History</div><h2 class="title">Professional Experience</h2><div class="timeline">
+<div class="job"><h3>Associate Engineer / Service Delivery &amp; Operations</h3><div class="period">Etisalat / e&amp; • UAE</div><p>Experienced in coordinating enterprise service delivery, operational performance, customer and stakeholder engagement, vendor coordination and service assurance across multiple ICT and telecom technologies.</p><ul><li>Supported end-to-end delivery and service operations for enterprise customers.</li><li>Managed SLA/KPI performance, escalations, service assurance and cross-functional coordination.</li><li>Worked across technologies including connectivity, GPON/FTTH, IPVPN, UCaaS, Wi-Fi, Fixed LTE and other enterprise services.</li></ul></div>
+<div class="job"><h3>Telecom &amp; Network Engineering Experience</h3><div class="period">Earlier Career • Telecom Operations</div><p>Built technical and operational experience in telecom engineering, RF and wireless technologies, field operations and customer service delivery.</p></div>
+</div></div></section>
+
+<section id="certifications" class="skills"><div class="wrap"><div class="eyebrow">Professional Credentials</div><h2 class="title">Certifications</h2><div class="certgrid"><div class="cert">PMP<small>Project Management</small></div><div class="cert">CSM<small>Scrum</small></div><div class="cert">Azure<small>Cloud Architecture</small></div><div class="cert">AI-900<small>Azure AI Fundamentals</small></div><div class="cert">ITIL 4<small>IT Service Management</small></div></div></div></section>
+
+<section id="contact" class="contact"><div class="wrap contactbox"><div><div class="eyebrow" style="color:#7fc6ff">Let's Connect</div><h2 class="title">Open to the right opportunity.</h2><p class="lead">Interested in Project Management, Service Delivery, Managed Services, Enterprise ICT and Telecom opportunities across the GCC.</p></div><div><a class="btn primary" href="mailto:rfahamedansari@gmail.com">Email Me</a></div></div></section>
+<footer><div class="wrap">© 2026 Ahamed Ansari. Professional Portfolio.</div></footer>
+</body></html>
